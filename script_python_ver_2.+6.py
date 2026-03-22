@@ -1,6 +1,6 @@
 #!/usr/bin/env python
 # -*- coding: utf-8 -*-
-
+#Python 2.6 Compatible Script
 import paramiko
 import socket
 
